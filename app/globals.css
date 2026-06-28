@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+/* ==================== Light Mode (Default) ==================== */
+:root {
+  /* Background colors */
+  --background: #ffffff;
+  --background-secondary: #f5f5f5;
+  --background-tertiary: #fafafa;
+
+  /* Text colors */
+  --foreground: #171717;
+  --foreground-secondary: #525252;
+  --foreground-muted: #737373;
+
+  /* Border colors */
+  --border: #e5e5e5;
+  --border-secondary: #d4d4d4;
+
+  /* Primary colors */
+  --primary: #1890ff;
+  --primary-hover: #40a9ff;
+  --primary-active: #096dd9;
+
+  /* Success colors */
+  --success: #52c41a;
+  --success-hover: #73d13d;
+
+  /* Warning colors */
+  --warning: #faad14;
+  --warning-hover: #ffc53d;
+
+  /* Error colors */
+  --error: #ff4d4f;
+  --error-hover: #ff7875;
+
+  /* Card & Surface */
+  --card-bg: #ffffff;
+  --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  /* Input */
+  --input-bg: #ffffff;
+  --input-border: #d9d9d9;
+  --input-focus-border: #40a9ff;
+}
+
+/* ==================== Dark Mode ==================== */
+.dark {
+  /* Background colors */
+  --background: #0a0a0a;
+  --background-secondary: #1a1a1a;
+  --background-tertiary: #262626;
+
+  /* Text colors */
+  --foreground: #ededed;
+  --foreground-secondary: #a3a3a3;
+  --foreground-muted: #737373;
+
+  /* Border colors */
+  --border: #262626;
+  --border-secondary: #404040;
+
+  /* Primary colors */
+  --primary: #1890ff;
+  --primary-hover: #40a9ff;
+  --primary-active: #096dd9;
+
+  /* Success colors */
+  --success: #52c41a;
+  --success-hover: #73d13d;
+
+  /* Warning colors */
+  --warning: #faad14;
+  --warning-hover: #ffc53d;
+
+  /* Error colors */
+  --error: #ff4d4f;
+  --error-hover: #ff7875;
+
+  /* Card & Surface */
+  --card-bg: #141414;
+  --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+
+  /* Input */
+  --input-bg: #1a1a1a;
+  --input-border: #434343;
+  --input-focus-border: #40a9ff;
+}
+
+/* ==================== Tailwind Theme Integration ==================== */
+@theme inline {
+  --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+  --color-background-tertiary: var(--background-tertiary);
+
+  --color-foreground: var(--foreground);
+  --color-foreground-secondary: var(--foreground-secondary);
+  --color-foreground-muted: var(--foreground-muted);
+
+  --color-border: var(--border);
+  --color-border-secondary: var(--border-secondary);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-active: var(--primary-active);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+
+  --color-card-bg: var(--card-bg);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ==================== Base Styles ==================== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ==================== Smooth Transitions for Theme Switch ==================== */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+/* Custom React Toastify styles */
+.Toastify__toast-container {
+  z-index: 9999;
+  color: #000;
+}
+
+.Toastify__toast {
+  font-family: inherit;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.Toastify__toast--success {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.Toastify__toast--error {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.Toastify__toast--warning {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.Toastify__toast--info {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.Toastify__progress-bar {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.Toastify__close-button {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.Toastify__close-button:hover {
+  color: white;
+}
